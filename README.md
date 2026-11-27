@@ -25,7 +25,6 @@ T-REx (Tandem Repeat Explorer) is a modular Bash/Python toolkit for the identifi
 - [arrayScope.sh](#arrayscopesh--genome-repeat-analysis-pipeline)
 - [satDNA_density.sh](#satdna_densitysh--circos-like-satellitome-density-plot)
 - [satDNA_similarity.py](#satdna_similaritypy--automated-alignment-of-satellite-dna-monomers-for-variant-and-superfamily-analysis)
-- [gene_extractor.sh](#gene_extractorsh--extract-gene-sequences-from-ncbi-by-species)
 - [monoMiner.py](#monominerpy--reference-guided-motif-mining-from-short-reads)
 - [run_satDNA_synteny.sh](#run_satdna_syntenysh--relationship-between-collinear-blocks-and-satdna-arrays)
 ## Quick Start
@@ -301,41 +300,6 @@ The script is fully interactive and requires only two inputs:
 ```bash
 python3 satDNA_similarity.py
 ```
-
-
----
-
-## gene_extractor.sh – Extract Gene Sequences from NCBI by Species
-
-### Description
-Automates the retrieval of genomic sequences for a given gene across multiple species using **[NCBI E-utilities](https://www.ncbi.nlm.nih.gov/books/NBK179288/)** and **datasets CLI**.
-
-###  Features
-- Searches for Gene ID using gene symbol and species name
-- Extracts genomic coordinates from NCBI
-- Fallback to RNA FASTA if coordinates are missing
-- Downloads sequences with `efetch`
-- Reverse-complements negative strands automatically
-- Outputs FASTA files named by gene and species
-
-###  Dependencies
-```bash
-conda install -c bioconda entrez-direct datasets-cli seqkit
-```
-Also requires: unzip, cut, sed, find, head
-
-### Input Files
-- Gene symbol (e.g., BRCA1)
-- Text file with one species per line
-
-### Output Files
-- `{GENE_SYMBOL}_{SPECIES_NAME}.fasta`
-
-###  Usage
-```bash
-bash gene_extractor.sh BRCA1 species.txt
-```
-
 ---
 
 

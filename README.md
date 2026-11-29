@@ -15,9 +15,7 @@ T-REx (Tandem Repeat Explorer) is a modular Bash/Python toolkit for the identifi
 - **arrayScope.sh** – Characterizing and locating tandem repeat arrays in assembled genomes.
 - **satDNA_density.sh** - Generating a circus overview of satDNAs density and distributions across a  genome assembly.
 - **satDNA_similarity.py** – Biological clustering of satellite DNA monomers into families and superfamilies, accounting for circularity, reverse-complement, and indels.
-- **satFlank.sh** – Studying the neighborhood of arrays using the assembled genome and its annotation.
 - **monoMiner.py** – Automated pipeline for identifying biological motifs in sequencing libraries, with parallel processing and filtering.
-- **gene_extractor.sh** – Automates the retrieval and extraction of the genomic sequence of a specific gene across multiple species using NCBI tools.
 - **run_satDNA_synteny.sh** – Investigates the relationship between satellite DNA (satDNA) arrays and conserved syntenic blocks identified by MCScan/JCVI.
   
 ---
